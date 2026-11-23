@@ -363,7 +363,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 492, y: -300}
+  m_AnchoredPosition: {x: 483, y: -231.45}
   m_SizeDelta: {x: 90.5071, y: 29.2102}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &284098694
@@ -722,7 +722,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -495, y: -300}
+  m_AnchoredPosition: {x: -490, y: -231.45}
   m_SizeDelta: {x: 90.5071, y: 29.2102}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &552028935
@@ -907,7 +907,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 44.4
+  m_fontSize: 18
   m_fontSizeBase: 50
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -1651,7 +1651,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.46060127}
   m_AnchorMax: {x: 0.35915568, y: 1}
-  m_AnchoredPosition: {x: 147.44598, y: 615.056}
+  m_AnchoredPosition: {x: 158.4, y: 549}
   m_SizeDelta: {x: 257.39984, y: 30.836243}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1785119918
@@ -1786,7 +1786,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.46060127}
   m_AnchorMax: {x: 0.35915568, y: 1}
-  m_AnchoredPosition: {x: 210.14111, y: 530.437}
+  m_AnchoredPosition: {x: 220.8, y: 465.5}
   m_SizeDelta: {x: 382.79004, y: 126.87796}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1909537611
@@ -1813,7 +1813,7 @@ MonoBehaviour:
 
 
     Version 1.00
-    introduces the initial game interfacem featuring a redesigned main menu, an atmospheric
+    introduces the initial game interface featuring a redesigned main menu, an atmospheric
     underground setting, and a navigation options for starting a new game or continuing
     an existing session.'
   m_isRightToLeft: 0
