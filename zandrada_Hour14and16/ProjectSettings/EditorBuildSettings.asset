@@ -4,5 +4,11 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/zandrada__Hour14.unity
+    guid: 70bc49b1fe79a70448b26e0138cdde8c
+  - enabled: 1
+    path: Assets/Scenes/zandrada_Hour16.unity
+    guid: 4165c91528add0749ac60dbc62afa695
   m_configObjects: {}
