@@ -455,7 +455,7 @@ MeshRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 670055587}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_DynamicOccludee: 1
@@ -882,8 +882,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5bdc93dab16990e448248bdd310ecde1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  powerupPrefab: {fileID: 7856186055483442535, guid: 3df5d2ab91469014984f53b458227db6, type: 3}
-  obstaclePrefrab: {fileID: 463060535237486208, guid: 91638403cb0cf6945b1a609abc0da2ee, type: 3}
+  powerupPrefab: {fileID: 2158002436750479195, guid: 8bc0b52ae5e04a6449a6874fb9c92595, type: 3}
+  obstaclePrefrab: {fileID: 2593366089169594631, guid: 4cb2cf0b88f42044ebf367b6f49ba0b5, type: 3}
   spawnCycle: 0.5
 --- !u!1 &1832329805 stripped
 GameObject:
